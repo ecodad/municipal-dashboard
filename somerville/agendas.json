@@ -28446,6 +28446,21 @@
   ],
   "window_meetings": [
     {
+      "occur_id": "2027_01_05_school-building-committee-meeting-virtual",
+      "title": "School Building Committee Meeting (Virtual)",
+      "start": "2027-01-05T16:30:00-05:00",
+      "date": "2027-01-05",
+      "time": "4:30 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/05/school-building-committee-meeting-virtual",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/j/82850877119?pwd=DcAKEq31DKcR7vdxP3QJamaSd6D7d3.1",
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
       "occur_id": "2027_01_05_historic-preservation-commission-meeting",
       "title": "Historic Preservation Commission Meeting",
       "start": "2027-01-05T18:45:00-05:00",
@@ -28472,6 +28487,36 @@
       "agenda_type": "MISSING",
       "has_zoom": false,
       "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_07_planning-board-meeting",
+      "title": "Planning Board Meeting",
+      "start": "2027-01-07T18:00:00-05:00",
+      "date": "2027-01-07",
+      "time": "6:00 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/07/planning-board-meeting",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_07_virtual-pre-construction-meeting-mystic-river-bicycle-and-pedestrian-bridge",
+      "title": "Virtual Pre-Construction Meeting for the Mystic River Bicycle and Pedestrian Bridge Project",
+      "start": "2027-01-07T18:30:00-05:00",
+      "date": "2027-01-07",
+      "time": "6:30 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/07/virtual-pre-construction-meeting-mystic-river-bicycle-and-pedestrian-bridge",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/webinar/register/WN_eh2qmZ-JTE6kZj2m74g9gA#/registration",
       "has_livestream": false,
       "pipeline_status": "missing"
     }
