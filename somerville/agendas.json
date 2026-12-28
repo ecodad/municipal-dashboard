@@ -28519,6 +28519,21 @@
       "zoom_url": "https://us02web.zoom.us/webinar/register/WN_eh2qmZ-JTE6kZj2m74g9gA#/registration",
       "has_livestream": false,
       "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_11_school-committee-regular-meeting",
+      "title": "School Committee Regular Meeting",
+      "start": "2027-01-11T19:00:00-05:00",
+      "date": "2027-01-11",
+      "time": "7:00 PM",
+      "location": "Somerville City Hall, City Council Chambers 93 Highland Ave. Somerville , MA 02143 United States",
+      "detail_url": "https://www.somervillema.gov/events/2027/01/11/school-committee-regular-meeting",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
     }
   ]
 }
