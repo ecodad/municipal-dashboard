@@ -28446,6 +28446,21 @@
   ],
   "window_meetings": [
     {
+      "occur_id": "2027_01_04_midterm-ceremonies-state-city-address-annual-organizational-meeting",
+      "title": "Midterm Ceremonies with ‘State of the City’ Address & Annual Organizational Meeting",
+      "start": "2027-01-04T18:00:00-05:00",
+      "date": "2027-01-04",
+      "time": "6:00 PM",
+      "location": "City Council Chamber 93 Highland Ave Somerville , MA 02143 United States",
+      "detail_url": "https://www.somervillema.gov/events/2027/01/04/midterm-ceremonies-state-city-address-annual-organizational-meeting",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
       "occur_id": "2027_01_05_school-building-committee-meeting-virtual",
       "title": "School Building Committee Meeting (Virtual)",
       "start": "2027-01-05T16:30:00-05:00",
@@ -28453,12 +28468,12 @@
       "time": "4:30 PM",
       "location": null,
       "detail_url": "https://www.somervillema.gov/events/2027/01/05/school-building-committee-meeting-virtual",
-      "agenda_url": null,
-      "agenda_type": "MISSING",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/school-building-20270105-agenda.pdf",
+      "agenda_type": "S3",
       "has_zoom": true,
       "zoom_url": "https://us02web.zoom.us/j/82850877119?pwd=DcAKEq31DKcR7vdxP3QJamaSd6D7d3.1",
       "has_livestream": false,
-      "pipeline_status": "missing"
+      "pipeline_status": "downloaded"
     },
     {
       "occur_id": "2027_01_05_historic-preservation-commission-meeting",
@@ -28528,6 +28543,21 @@
       "time": "7:00 PM",
       "location": "Somerville City Hall, City Council Chambers 93 Highland Ave. Somerville , MA 02143 United States",
       "detail_url": "https://www.somervillema.gov/events/2027/01/11/school-committee-regular-meeting",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_12_urban-design-commission-meeting",
+      "title": "Urban Design Commission Meeting",
+      "start": "2027-01-12T18:00:00-05:00",
+      "date": "2027-01-12",
+      "time": "6:00 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/12/urban-design-commission-meeting",
       "agenda_url": null,
       "agenda_type": "MISSING",
       "has_zoom": false,
