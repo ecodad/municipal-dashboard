@@ -28564,6 +28564,51 @@
       "zoom_url": null,
       "has_livestream": false,
       "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_13_traffic-commission-meeting",
+      "title": "Traffic Commission Meeting",
+      "start": "2027-01-13T17:30:00-05:00",
+      "date": "2027-01-13",
+      "time": "5:30 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/13/traffic-commission-meeting",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_13_school-committee-finance-and-facilities-subcommittee-meeting",
+      "title": "School Committee Finance and Facilities Subcommittee Meeting",
+      "start": "2027-01-13T18:00:00-05:00",
+      "date": "2027-01-13",
+      "time": "6:00 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/13/school-committee-finance-and-facilities-subcommittee-meeting",
+      "agenda_url": null,
+      "agenda_type": "MISSING",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "missing"
+    },
+    {
+      "occur_id": "2027_01_13_municipal-scholarship-committee-meeting",
+      "title": "Municipal Scholarship Committee Meeting",
+      "start": "2027-01-13T18:30:00-05:00",
+      "date": "2027-01-13",
+      "time": "6:30 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/13/municipal-scholarship-committee-meeting",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/municipal-scholarship-20270113-agenda.pdf",
+      "agenda_type": "S3",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/j/82081396385?pwd=wTAcKTJIk8zyHS8QnYREmbsSjwxand.1",
+      "has_livestream": false,
+      "pipeline_status": "downloaded"
     }
   ]
 }
