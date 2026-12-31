@@ -28461,6 +28461,21 @@
       "pipeline_status": "missing"
     },
     {
+      "occur_id": "2027_01_04_school-committee-organizational-meeting-school-committee",
+      "title": "School Committee Organizational Meeting of the School Committee",
+      "start": "2027-01-04T18:00:00-05:00",
+      "date": "2027-01-04",
+      "time": "6:00 PM",
+      "location": "Somerville City Hall, City Council Chambers 93 Highland Ave. Somerville , MA 02143 United States",
+      "detail_url": "https://www.somervillema.gov/events/2027/01/04/school-committee-organizational-meeting-school-committee",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/Call%20for%20the%20Week%20of%20123026_1.pdf",
+      "agenda_type": "S3",
+      "has_zoom": false,
+      "zoom_url": null,
+      "has_livestream": false,
+      "pipeline_status": "downloaded"
+    },
+    {
       "occur_id": "2027_01_05_school-building-committee-meeting-virtual",
       "title": "School Building Committee Meeting (Virtual)",
       "start": "2027-01-05T16:30:00-05:00",
@@ -28483,12 +28498,27 @@
       "time": "6:45 PM",
       "location": null,
       "detail_url": "https://www.somervillema.gov/events/2027/01/05/historic-preservation-commission-meeting",
-      "agenda_url": null,
-      "agenda_type": "MISSING",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/historic-preservation-20270105-agenda.pdf",
+      "agenda_type": "S3",
       "has_zoom": true,
       "zoom_url": "https://us02web.zoom.us/webinar/register/WN_D4HaJ0eFQ7C7S0HZpwNvEA",
       "has_livestream": false,
-      "pipeline_status": "missing"
+      "pipeline_status": "downloaded"
+    },
+    {
+      "occur_id": "2027_01_06_ranked-choice-voting-committee-meeting",
+      "title": "Ranked-Choice Voting Committee Meeting",
+      "start": "2027-01-06T18:00:00-05:00",
+      "date": "2027-01-06",
+      "time": "6:00 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/06/ranked-choice-voting-committee-meeting",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/ranked-choice-20270107-agenda.pdf",
+      "agenda_type": "S3",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/j/86894862491",
+      "has_livestream": false,
+      "pipeline_status": "downloaded"
     },
     {
       "occur_id": "2027_01_06_zoning-board-appeals-meeting",
@@ -28498,12 +28528,12 @@
       "time": "6:00 PM",
       "location": null,
       "detail_url": "https://www.somervillema.gov/events/2027/01/06/zoning-board-appeals-meeting",
-      "agenda_url": null,
-      "agenda_type": "MISSING",
-      "has_zoom": false,
-      "zoom_url": null,
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/zoning-20270106-agenda.pdf",
+      "agenda_type": "S3",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/webinar/register/WN_4ksUZRh3Q8GLB4jdA8bORA",
       "has_livestream": false,
-      "pipeline_status": "missing"
+      "pipeline_status": "downloaded"
     },
     {
       "occur_id": "2027_01_07_planning-board-meeting",
@@ -28513,12 +28543,12 @@
       "time": "6:00 PM",
       "location": null,
       "detail_url": "https://www.somervillema.gov/events/2027/01/07/planning-board-meeting",
-      "agenda_url": null,
-      "agenda_type": "MISSING",
-      "has_zoom": false,
-      "zoom_url": null,
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/planning-20270107-agenda.pdf",
+      "agenda_type": "S3",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/webinar/register/WN_0C_vomu3SZaka7PueUlUZw",
       "has_livestream": false,
-      "pipeline_status": "missing"
+      "pipeline_status": "downloaded"
     },
     {
       "occur_id": "2027_01_07_virtual-pre-construction-meeting-mystic-river-bicycle-and-pedestrian-bridge",
