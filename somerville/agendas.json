@@ -28446,21 +28446,6 @@
   ],
   "window_meetings": [
     {
-      "occur_id": "2027_01_04_midterm-ceremonies-state-city-address-annual-organizational-meeting",
-      "title": "Midterm Ceremonies with ‘State of the City’ Address & Annual Organizational Meeting",
-      "start": "2027-01-04T18:00:00-05:00",
-      "date": "2027-01-04",
-      "time": "6:00 PM",
-      "location": "City Council Chamber 93 Highland Ave Somerville , MA 02143 United States",
-      "detail_url": "https://www.somervillema.gov/events/2027/01/04/midterm-ceremonies-state-city-address-annual-organizational-meeting",
-      "agenda_url": null,
-      "agenda_type": "MISSING",
-      "has_zoom": false,
-      "zoom_url": null,
-      "has_livestream": false,
-      "pipeline_status": "missing"
-    },
-    {
       "occur_id": "2027_01_04_school-committee-organizational-meeting-school-committee",
       "title": "School Committee Organizational Meeting of the School Committee",
       "start": "2027-01-04T18:00:00-05:00",
@@ -28513,7 +28498,7 @@
       "time": "6:00 PM",
       "location": null,
       "detail_url": "https://www.somervillema.gov/events/2027/01/06/ranked-choice-voting-committee-meeting",
-      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/ranked-choice-20270107-agenda.pdf",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/ranked-choice-20270106-agenda.pdf",
       "agenda_type": "S3",
       "has_zoom": true,
       "zoom_url": "https://us02web.zoom.us/j/86894862491",
