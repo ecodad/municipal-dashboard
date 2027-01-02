@@ -28491,21 +28491,6 @@
       "pipeline_status": "downloaded"
     },
     {
-      "occur_id": "2027_01_06_ranked-choice-voting-committee-meeting",
-      "title": "Ranked-Choice Voting Committee Meeting",
-      "start": "2027-01-06T18:00:00-05:00",
-      "date": "2027-01-06",
-      "time": "6:00 PM",
-      "location": null,
-      "detail_url": "https://www.somervillema.gov/events/2027/01/06/ranked-choice-voting-committee-meeting",
-      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/ranked-choice-20270106-agenda.pdf",
-      "agenda_type": "S3",
-      "has_zoom": true,
-      "zoom_url": "https://us02web.zoom.us/j/86894862491",
-      "has_livestream": false,
-      "pipeline_status": "downloaded"
-    },
-    {
       "occur_id": "2027_01_06_zoning-board-appeals-meeting",
       "title": "Zoning Board of Appeals Meeting",
       "start": "2027-01-06T18:00:00-05:00",
@@ -28517,6 +28502,21 @@
       "agenda_type": "S3",
       "has_zoom": true,
       "zoom_url": "https://us02web.zoom.us/webinar/register/WN_4ksUZRh3Q8GLB4jdA8bORA",
+      "has_livestream": false,
+      "pipeline_status": "downloaded"
+    },
+    {
+      "occur_id": "2027_01_06_ranked-choice-voting-committee-meeting",
+      "title": "Ranked-Choice Voting Committee Meeting",
+      "start": "2027-01-06T18:00:00-05:00",
+      "date": "2027-01-06",
+      "time": "6:00 PM",
+      "location": null,
+      "detail_url": "https://www.somervillema.gov/events/2027/01/06/ranked-choice-voting-committee-meeting",
+      "agenda_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/ranked-choice-20270106-agenda.pdf",
+      "agenda_type": "S3",
+      "has_zoom": true,
+      "zoom_url": "https://us02web.zoom.us/j/86894862491",
       "has_livestream": false,
       "pipeline_status": "downloaded"
     },
